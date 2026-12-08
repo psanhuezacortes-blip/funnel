@@ -441,14 +441,15 @@ nav.scrolled{background:rgba(255,255,255,0.97);backdrop-filter:blur(16px);border
 .empatia-heading{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(40px,5.5vw,80px);letter-spacing:-2px;line-height:1.05;color:#ffffff;}
 .empatia-heading em{font-style:italic;color:var(--gold2);}
 
-.ruta-bullets{list-style:none;padding:0;border-top:1px solid var(--hair-inv);max-width:900px;margin:0 auto 24px;}
-.ruta-bullets li{display:grid;grid-template-columns:48px 1fr;gap:18px;padding:25px 0;border-bottom:1px solid var(--hair-inv);align-items:start;}
+.ruta-bullets{list-style:none;padding:0;border-top:1px solid var(--hair-inv);max-width:1200px;margin:0 auto 24px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:28px;row-gap:0;}
+.ruta-bullets li{display:block;padding:25px 0;border-bottom:1px solid var(--hair-inv);align-items:start;}
 .ruta-num{font-family:'Cormorant Garamond',serif;font-size:22px;font-style:italic;color:var(--gold2);line-height:1.3;font-weight:500;}
-.ruta-copy strong{display:block;font-family:'Cormorant Garamond',serif;font-size:clamp(23px,2vw,29px);line-height:1.35;color:#fff;font-weight:600;margin-bottom:5px;}
+.ruta-copy strong{display:block;font-family:'Cormorant Garamond',serif;font-size:clamp(20px,1.65vw,25px);line-height:1.35;color:#fff;font-weight:600;margin-bottom:5px;}
 .ruta-copy span{display:block;font-family:'Cormorant Garamond',serif;font-size:clamp(18px,1.6vw,21px);line-height:1.6;color:rgba(255,255,255,.82);}
 /* Todo el texto de la lista debe mantener contraste blanco */
 .ruta-bullets,.ruta-bullets li,.ruta-bullets li *{color:#fff !important;}
-@media(max-width:640px){.ruta-bullets li{grid-template-columns:38px 1fr;gap:12px;padding:22px 0;}}
+@media(max-width:900px){.ruta-bullets{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:22px;}}
+@media(max-width:640px){.ruta-bullets{grid-template-columns:1fr;}.ruta-bullets li{padding:22px 0;}}
 
 .empatia-blocks{max-width:800px;margin:72px auto 0;display:flex;flex-direction:column;gap:48px;}
 .empatia-block-label{font-size:11px;letter-spacing:5px;text-transform:uppercase;color:var(--gold);margin-bottom:14px;}
