@@ -702,16 +702,21 @@ nav.scrolled{background:rgba(255,255,255,0.97);backdrop-filter:blur(16px);border
 
 /* Override: sección Inversión con fondo blanco y títulos negros y grandes */
 .inversion{background:#ffffff;}
-.inversion .eyebrow{color:#000000;font-size:clamp(28px,3.2vw,40px);font-weight:600;letter-spacing:1px;text-transform:none;font-family:'Cormorant Garamond',serif;margin-bottom:16px;}
-.inversion .somos-name{color:#0d0d0d;}
+.inversion .eyebrow{color:#000000;font-size:clamp(28px,3.2vw,40px);font-weight:700;letter-spacing:1px;text-transform:none;font-family:'Cormorant Garamond',serif;margin-bottom:16px;}
+.inversion .somos-name{color:#0d0d0d;font-weight:600;}
 .inversion .somos-rule{background:var(--gold);}
-.inversion-intro,.inversion-mid,.inversion-warning{color:#333333;}
-.inversion-price{color:#0d0d0d;}
-.inversion-note{color:#555555;}
-.inversion-bullet{color:#0d0d0d;border-color:rgba(0,0,0,.06);border-left-color:var(--gold2);background:rgba(179,96,60,.025);}
-.inversion-bullet:last-child{border-bottom:1px solid rgba(0,0,0,.1);}
-.inversion-bullet strong{color:#c98955;font-style:italic;}
-.inversion-tagline{color:#0d0d0d;}
+.inversion-intro,.inversion-mid,.inversion-warning{color:#222222;font-size:clamp(20px,1.8vw,24px);font-weight:600;line-height:1.7;}
+.inversion-price{color:#0d0d0d;font-weight:600;}
+.inversion-note{color:#333333;font-weight:600;}
+.inversion-bullet{color:#0d0d0d;font-size:clamp(22px,2.3vw,30px);font-weight:500;border-color:rgba(0,0,0,.12);border-left-color:var(--gold2);background:rgba(179,96,60,.035);}
+.inversion-bullet:last-child{border-bottom:1px solid rgba(0,0,0,.14);}
+.inversion-bullet strong{color:#a85e32;font-style:italic;font-weight:700;}
+.inversion-tagline{color:#0d0d0d;font-size:clamp(22px,2.4vw,30px);font-weight:600;}
+
+/* Más contraste y presencia para los textos negros sobre fondo blanco */
+.testi-written-heading{font-weight:700;color:#000;}
+.testi-written-quote{font-size:clamp(21px,1.8vw,24px);font-weight:600;line-height:1.6;color:#111;}
+.testi-written-author{font-weight:700;color:#111;}
 
 @keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
 
