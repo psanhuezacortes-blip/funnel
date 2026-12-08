@@ -770,7 +770,7 @@ nav.scrolled{background:rgba(255,255,255,0.97);backdrop-filter:blur(16px);border
   .body,.dolor-text,.op-acc-text,.faq-a,.presentacion-body,
   .presentacion-closing,.bono-body,.inversion-intro,.inversion-mid,.inversion-warning,
   .ahora-card-body,.somos-cred,.inc-sub,.testi-q,.op-imagina-intro,.op-imagina-close,
-  .op-st-text,.recap-text{text-align:left;}
+  .op-st-text,.recap-text{text-align:justify !important;}
   .presentacion-subtitle{text-align:center;}
 }
 /* TIPOGRAFÍA GENERAL: Cormorant Garamond. Se conservan botones y textos dorados. */
@@ -857,6 +857,15 @@ p, p * { font-family:'Cormorant Garamond',serif !important; }
 .inversion p * {
   font-family: 'Cormorant Garamond', serif !important;
 }
+
+/* JUSTIFICACIÓN GENERAL: párrafos, listas y preguntas */
+body p,
+body li,
+body .faq-q,
+body .faq-a {
+  text-align: justify !important;
+}
+
 </style>
 <!-- Las herramientas de analítica y publicidad solo se cargan si la persona acepta las cookies no esenciales. -->
 </head>
