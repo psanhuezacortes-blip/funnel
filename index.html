@@ -455,6 +455,22 @@ nav.scrolled{background:rgba(255,255,255,0.97);backdrop-filter:blur(16px);border
 .hero-cta-wrap{animation:fadeUp .9s .5s cubic-bezier(.16,1,.3,1) both;text-align:center;}
 .hero-deck strong,.hero-subdeck strong{font-family:'Cormorant Garamond',serif !important;color:var(--gold2);font-weight:400 !important;font-style:normal !important;opacity:1;text-shadow:none;}
 
+/* Hero: misma tipografía y tamaño de los párrafos de la segunda sección, en negrita. */
+.hero-inner .hero-subdeck,
+.hero-inner .hero-deck {
+  font-family:'Cormorant Garamond',serif!important;
+  font-size:clamp(24px,1.9vw,29px)!important;
+  line-height:1.65!important;
+  font-weight:700!important;
+}
+.hero-inner .hero-subdeck strong,
+.hero-inner .hero-deck strong {
+  font-family:'Cormorant Garamond',serif!important;
+  font-weight:700!important;
+  color:inherit!important;
+  text-shadow:none!important;
+}
+
 /* ── EMPATÍA ── */
 .empatia{padding:120px 0;background:var(--deep);border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);}
 .empatia-head{max-width:700px;margin:0 auto 72px;text-align:center;}
@@ -1197,10 +1213,10 @@ main section .faq-a {
       Divorcio en Chile desde el Exterior: <em>Domina el juego</em>
     </h1>
     <p class="hero-subdeck">
-      Conoce las reglas que sí cambian el resultado.
+      <strong>Conoce las reglas que sí cambian el resultado.</strong>
     </p>
     <p class="hero-deck">
-      Utiliza la catapulta legal que ha permitido a más de 300 chilenos en el exterior conseguir un nuevo estatus legal, familiar y económico en menos de 90 días, sin consulados, viajes ni laberintos legales.
+      <strong>Utiliza la catapulta legal que ha permitido a más de 300 chilenos en el exterior conseguir un nuevo estatus legal, familiar y económico en menos de 90 días, sin consulados, viajes ni laberintos legales.</strong>
     </p>
   </div>
 </section>
